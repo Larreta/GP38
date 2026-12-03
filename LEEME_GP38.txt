@@ -1,0 +1,60 @@
+GEOMETRÍA EN TUS MANOS · GUÍA 38
+
+ABRIR SIN INSTALAR NADA
+
+Abre index.html con Chrome, Edge o Firefox. El diseño, las fuentes LaTeX, los 14 ejercicios y las descargas están incorporados. No depende de archivos vecinos ni de internet. Si recibiste GP38_Geometria.html por separado, es la misma web y también se abre directamente.
+
+Para conservar el respaldo completo, extrae el ZIP principal con clic derecho > Extraer todo. En Windows el archivo puede aparecer como index, de tipo Chrome HTML Document, si las extensiones están ocultas.
+
+QUÉ INCLUYE
+
+14 ejercicios didácticos de GP38.pdf, desarrollados en 84 pasos. Conceptos desde cero, demostraciones de los ángulos rectos solicitados, comprobaciones independientes y distinción entre área lateral y total.
+
+LABORATORIO TRIDIMENSIONAL
+
+Arrastra el dibujo para girarlo. También puedes abrir Controles de cámara y usar Giro, Elevación, Isométrica, Superior o Frontal. La cámara solo modifica la proyección: no cambia las medidas ni los ángulos reales.
+
+Siguiente paso o Avanzar paso recorre la solución. Anterior retrocede. Reiniciar vuelve a los datos originales. Trazar este paso repite las construcciones; Ver capas del paso permite comparar con el sólido original.
+
+En los modelos disponibles, Abrir desarrollo despliega las caras por sus bisagras. Puedes detenerte en cualquier porcentaje de apertura con el deslizador. Las caras conservan sus lados y áreas durante todo el movimiento. Los ejes espaciales están numerados en los ejercicios de coordenadas. Las aristas ocultas se dibujan discontinuas.
+
+Pulsa una cara para identificarla; al completar la solución se muestra información de su área. El contador se refiere al sólido cerrado, incluso cuando su desarrollo está abierto.
+
+La apertura se ofrece en las pirámides de los ejercicios 6, 8, 11 y 13, en el prisma pentagonal del 12 y en el tronco de pirámide del 14. No se deforma una pirámide no centrada para aparentar una regular.
+
+Al completar ciertos ejercicios aparece Explorar y comprobar: puedes seleccionar puntos, cambiar la base del tetraedro o variar la escala de algunos sólidos. Esas variaciones están identificadas; la solución escrita conserva los datos originales.
+
+Las preguntas Comprueba tu idea son opcionales y dan retroalimentación. La reproducción automática puede pausarse y tiene control de ritmo. El tema Verde es una paleta verde real. El progreso se guarda en este navegador cuando lo permite.
+
+Para desplazar la página en un móvil, desliza fuera del dibujo: dentro del dibujo se controla la rotación del sólido.
+
+PRECISIONES MATEMÁTICAS
+
+1. Se declara la numeración de los octantes: I(+,+,+), II(−,+,+), III(−,−,+), IV(+,−,+), V(+,+,−), VI(−,+,−), VII(−,−,−), VIII(+,−,−). Los signos son independientes de otras convenciones de numeración.
+3. La solución principal toma P₁P₂P₃, cara del plano de corte, como base. Entonces la suma de aristas es 18+2√13+3√5 y el área lateral 27. Si se elige una cara distinta como base, cambia el área lateral; el laboratorio y el desarrollo lo indican.
+7. El ángulo recto del triángulo HAB está en A. HA=8 es una diagonal de cara; HD=6 es la altura vertical.
+9. El vértice E está sobre A, no sobre el centro del cuadrado. La cara EBC es rectángula en B y su área es 18√2 cm².
+10. AD=3 es un segmento oblicuo, no la altura vertical del prisma.
+12. El resultado 820 cm² usa la apotema dada 5,5 cm. El pentágono regular exacto de lado 8 tiene apotema aproximada 5,5055; el modelo identifica ese redondeo.
+13. Se pide área lateral: 260 cm². La base no se suma.
+14. El área total es 728 cm². La apotema inclinada 13 es distinta de la altura vertical √165.
+
+PDF Y CÓDIGO
+
+Los botones de la web descargan el PDF completo, las 14 soluciones individuales y los enunciados originales. GP38_Soluciones.pdf también aparece como archivo independiente en el paquete.
+
+Fuentes_VSCode_GP38.zip es el respaldo editable. Extrae ese respaldo en otra carpeta para abrirlo con VS Code. Su public/index.html es modular: conserva juntos HTML, CSS, JavaScript y documentos.js. DESARROLLO.md explica cómo regenerar los archivos autónomos y los PDF. No necesitas hacerlo para usar la web.
+
+GITHUB INDEPENDIENTE
+
+Crea un repositorio nuevo, por ejemplo Geometria_GP38.
+1. Sube index.html a la raíz de la rama elegida y confirma Commit changes. Este único archivo contiene la web completa.
+2. Sube .nojekyll a esa misma raíz. Si no aparece, usa Add file > Create new file; nombre .nojekyll; contenido Sitio estatico.; confirma Commit changes.
+3. Los PDF, el ZIP de fuentes y las instrucciones son respaldos opcionales. La web no depende de esas copias externas.
+4. En Settings > Pages elige Deploy from a branch, la rama donde está index.html y / (root). Guarda y abre el enlace que muestre Pages cuando termine la publicación.
+
+No subas únicamente el ZIP principal esperando que se convierta en una web: primero extrae index.html. El ZIP de fuentes puede conservarse comprimido como respaldo.
+
+Documentación oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+Material de estudio independiente basado en la guía aportada por el usuario. No es un solucionario oficial de ESPOL. Los enunciados conservan la autoría de su institución de origen. KaTeX se distribuye con su licencia MIT incluida en el respaldo.

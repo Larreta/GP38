@@ -1,0 +1,8 @@
+ORDEN DE SUBIDA · Geometria_GP38
+
+1. index.html (todo lo necesario para la web está dentro de este archivo).
+2. .nojekyll (si no aparece, créalo como indica LEEME_GP38.txt).
+
+Respaldos opcionales: GP38_Soluciones.pdf, Fuentes_VSCode_GP38.zip, LEEME_GP38.txt y ARCHIVOS_GITHUB.txt.
+
+Confirmar Commit changes en la misma rama. En Settings > Pages seleccionar esa rama y / (root).
